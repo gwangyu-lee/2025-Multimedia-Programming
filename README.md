@@ -1,7 +1,7 @@
 # 2025-Multimedia-Programming
 
-Spring 2025    
-MARTE Lab, Graduate School of Digital Image & Contents, Dongguk University, Seoul    
+Spring 2025\
+MARTE Lab, Department of Multimedia, Dongguk University, Seoul\
 Lecturer: Gwangyu Lee
 
 ## GrandMA3
